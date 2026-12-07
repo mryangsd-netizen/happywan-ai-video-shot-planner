@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happywan-shot-planner-notes.onrender.com/sitemap.xml
