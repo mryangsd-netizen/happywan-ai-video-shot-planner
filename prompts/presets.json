@@ -1,0 +1,38 @@
+{
+  "brand": "HappyWan",
+  "homepage": "https://happywanai.org/",
+  "engines": "HappyHorse 1.0 and Wan 2.7 live inference engines",
+  "verified_specs": [
+    "720p and 1080p MP4 video output in the browser",
+    "2-15 second clips with native audio sync",
+    "Text-to-video, image-to-video, and multi-reference shot planning",
+    "Built-in browser utilities: Video Frame Extractor, GIF to Video, and Video Compressor",
+    "Upfront credit pricing starting at $16/mo (annual, 900 credits/mo) or $20/mo monthly"
+  ],
+  "sample_prompts": [
+    {
+      "name": "Cinematic Push-In",
+      "mode": "text-to-video",
+      "resolution": "1080p",
+      "duration_sec": 6,
+      "audio": true,
+      "prompt": "Slow dolly-in across a sunlit coastal studio desk, gentle ocean breeze moving linen curtains, crisp ambient waves and soft room tone, natural 35mm film color"
+    },
+    {
+      "name": "Product Still Animation",
+      "mode": "image-to-video",
+      "resolution": "1080p",
+      "duration_sec": 5,
+      "audio": true,
+      "prompt": "Subtle orbital camera glide around the hero subject, soft studio rim light reflections, crisp minimal mechanical ambience, smooth steady motion"
+    },
+    {
+      "name": "Keyframe Transition",
+      "mode": "first-last-frame",
+      "resolution": "1080p",
+      "duration_sec": 8,
+      "audio": true,
+      "prompt": "Smooth unbroken transition from dusk city rooftop to illuminated night skyline, gradual warm tungsten glow, subtle urban wind soundscape"
+    }
+  ]
+}
